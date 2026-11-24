@@ -1,0 +1,45 @@
+CustID,CompanyName,Address,City,State,Phone,Email,PM_Contract,CreatedDate
+C-1024,Granite Tire Distributors,6154 Enterprise Blvd,Cincinnati,Ohio,+1 330 756 5956,maint@granite.com,,2017-11-27
+C-1002,Tri-County Distribution,3911 Industrial Pkwy,Dayton,Oh,5139339928,,yes,05/26/2021
+C-TEST,TEST CUSTOMER DO NOT USE,,,,,,,2019-01-01
+C-1012,Northgate Industrial Park,6047 Enterprise Blvd,Mansfield,Ohio,(614) 446-2290,service@northgate.com,Y,09/25/2023
+C-1019,Westside Lumber,6670 Industrial Pkwy,Hamilton,Ohio,260.202.7396,,N,2020-12-24
+C-1025,Heartland Produce,2300 Enterprise Blvd,Muncie,IN,937.960.3546,service@heartland.com,,12/11/2018
+C-1035,Ironhorse Rail Transload,9077 Industrial Pkwy,Marion,oh,+1 317 415 8043,service@ironhorse.com,No,2019-08-15
+C-1004,Riverside Foods Warehouse,7627 Commerce Dr,Cincinnati,OH ,937-765-5803 x89,maint@riverside.com,N,04/23/2021
+C-1001,Buckeye Cold Storage,4606 Warehouse Rd,Columbus,Ohio,419-954-2679 x79,service@buckeye.com,Y,07/02/2021
+C-1014,Lakeshore Auto Parts DC,6218 Depot St,Sandusky,Oh,330-323-5061,maint@lakeshore.com,N,10/18/2017
+C-1020,Union Cold Chain,4961 Warehouse Rd,Indianapolis,IN,(859) 953-9883,,Y,10/16/2017
+C-1027,Eastgate Medical Supply,7339 Freight Ln,Cincinnati,Oh,614-314-2232 x29,,,06/19/2017
+C-1006,Bluegrass Beverage Co,1269 Distribution Way,Louisville,Ky,5133678573,maint@bluegrass.com,No,2022-09-08
+C-1015,Harmon Furniture Warehouse,1064 Warehouse Rd,Richmond,IN,+1 614 538 2160,service@harmon.com,N,08/07/2022
+C-1039,Buckeye Cold Storage Inc.,4606 Warehouse Rd,Columbus,Ohio,419-954-2679 x79,service@buckeye.com,Y,07/02/2021
+C-1030,Commonwealth Hardware,1871 Freight Ln,Florence,KY,3304274269,maint@commonwealth.com,N,04/08/2023
+C-1007,Allen Paper Supply,3852 Industrial Pkwy,Fort Wayne,Indiana,260-474-2084,maint@allen.com,No,2019-04-21
+C-1021,Keystone Plastics,8420 Commerce Dr,Zanesville,Ohio,937-809-2113 x40,,yes,10/08/2017
+C-1013,Kroft Steel Service,7887 Distribution Way,Canton,oh,740-821-7932,,No,2022-04-23
+C-1028,Trident Electrical Supply,6074 Industrial Pkwy,Columbus,oh,513-898-5088 x23,service@trident.com,N,2023-09-28
+C-1022,Redline Express LTL,9662 Logistics Ct,Dayton,oh,513-885-6147,service@redline.com,yes,2018-11-21
+C-1005,Hoosier Logistics,3833 Enterprise Blvd,Indianapolis,IN,513.303.7227,,No,2023-06-06
+C-1041,Bobs Appliance Outlet,8380 Depot St,Newark,oh,614.294.7939,maint@bobs.com,Y,2019-03-21
+C-1033,Atlas Moving & Storage,827 Freight Ln,Akron,OH,740.751.4228,service@atlas.com,Y,2022-06-20
+C-1026,Bob's Appliance Outlet,8380 Depot St,Newark,oh,614.294.7939,maint@bobs.com,Y,2019-03-21
+C-1042,REDLINE EXPRESS LTL,9662 Logistics Ct,Dayton,oh,513-885-6147,service@redline.com,yes,2018-11-21
+C-1009,Ohio Valley Grocers,8185 Commerce Dr,Marietta,OH,937-356-3621 x64,service@ohio.com,,2017-07-13
+C-1008,Summit Building Products,7617 Distribution Way,Akron,oh,419.452.9830,maint@summit.com,yes,07/12/2021
+C-1010,Crossroads Cartage,288 Commerce Dr,Springfield,Oh,(317) 987-6573,maint@crossroads.com,yes,2018-08-01
+C-1023,Maple Leaf Packaging,1288 Industrial Pkwy,Toledo,OH ,(859) 776-2638,maint@maple.com,Y,2021-05-05
+C-1003,Great Lakes Freight Terminal,7024 Logistics Ct,Toledo,oh,(419) 420-6514,service@great.com,yes,2017-06-28
+C-1040,Bluegrass Beverage Company,1269 Distribution Way,Louisville,Ky,5133678573,maint@bluegrass.com,No,2022-09-08
+C-1037,Oakridge Flooring Supply,857 Warehouse Rd,Lancaster,OH ,8599862193,,No,2021-04-23
+C-1038,Twin Rivers Seafood,190 Commerce Dr,Cincinnati,OH ,5133809486,service@twin.com,,02/15/2018
+C-1032,Fairfield Fulfillment,4449 Industrial Pkwy,Fairfield,OH,859-644-6663 x50,,yes,2021-09-04
+C-1034,Clearwater Bottling,5020 Enterprise Blvd,Mansfield,OH ,+1 502 612 5844,service@clearwater.com,Y,11/13/2020
+C-1018,Central Ohio Beverage,1335 Depot St,Columbus,Oh,(937) 251-9856,service@central.com,Y,2018-07-16
+C-1016,Pioneer Feed & Grain,9540 Depot St,Findlay,Ohio,(330) 616-4119,maint@pioneer.com,No,2020-06-14
+C-1017,Valley Pharma Distributors,1712 Industrial Pkwy,Lexington,Kentucky,502-311-5073,maint@valley.com,,03/14/2020
+C-1043,Crossroads Cartage LLC,288 Commerce Dr,Springfield,Oh,(317) 987-6573,maint@crossroads.com,yes,2018-08-01
+C-1031,Prairie State Logistics,4664 Commerce Dr,Richmond,Indiana,5028569346,service@prairie.com,,2019-01-04
+C-1011,Midwest Pet Supply,8417 Commerce Dr,Lima,oh,740-823-4258,maint@midwest.com,Y,2021-09-01
+C-1029,Sunrise Bakery Distribution,3978 Distribution Way,Dayton,Ohio,260-225-3938 x52,maint@sunrise.com,yes,11/28/2023
+C-1036,Liberty Office Products,2880 Commerce Dr,Columbus,oh,(740) 879-6491,maint@liberty.com,No,04/26/2019
