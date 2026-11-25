@@ -11,3 +11,9 @@
 - Extra spaces before and after names ( Tri-County Distribution, Fairfield Fulfillment  ).
 - Money in different formats $ ( 140.00 , $375.00, $ 85.00).
 - Warranty rows mixed in with billable ones
+
+### Counts from SQL
+- The file has 319 rows
+- 3 of them are completely blank, so there are 316 real calls
+- 24 rows have no work order number, but that includes the 3 blank ones. The real figure is 21 calls.
+  
