@@ -21,7 +21,7 @@
 - Memo is in different formats (WO#24006, WO 24013, wo24027, Work order 24021, WO# 24029 - overhead door)
 - Some Memos are completely blank
 - Amount is in different formats ($ 1,000.00, 500.00, "5,350.00",$860.00)
-- Customer names sometimes have , LLC added 
+- Customer names sometimes have , LLC added (30 of 229 invoices)
 - SQLite import stores every column as text, so Amount and Hours need cleaning before any math
 
 ##### Counts from SQL
