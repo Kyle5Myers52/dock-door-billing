@@ -23,6 +23,7 @@
 - Amount is in different formats ($ 1,000.00, 500.00, "5,350.00",$860.00)
 - Customer names sometimes have , LLC added (30 of 229 invoices)
 - SQLite import stores every column as text, so Amount and Hours need cleaning before any math
+- Duplicate invoice: 5212 and 5213 are both WO24153 (Northgate, $4,600, both Paid). Call log confirms one job = $4,600 (6 hrs x $125 + $3,850 parts). Possible $4,600 overcharge to flag for Dave.
 
 ##### Counts from SQL
 - Total of 229 invoices
