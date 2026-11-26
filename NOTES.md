@@ -27,3 +27,4 @@
 ##### Counts from SQL
 - Total of 229 invoices
 - 26 out of 229 have a blank memo
+- 56 out of 229 invoices have no WO number: 26 blank memos plus 30 'service' memos with only a description.
