@@ -22,3 +22,4 @@
 - Some Memos are completely blank
 - Amount is in different formats ($ 1,000.00, 500.00, "5,350.00",$860.00)
 - Customer names sometimes have , LLC added 
+- SQLite import stores every column as text, so Amount and Hours need cleaning before any math
