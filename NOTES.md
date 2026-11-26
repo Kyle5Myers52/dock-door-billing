@@ -16,4 +16,9 @@
 - The file has 319 rows
 - 3 of them are completely blank, so there are 316 real calls
 - 24 rows have no work order number, but that includes the 3 blank ones. The real figure is 21 calls.
-  
+
+#### quickbooks_invoices.csv
+- Memo is in different formats (WO#24006, WO 24013, wo24027, Work order 24021, WO# 24029 - overhead door)
+- Some Memos are completely blank
+- Amount is in different formats ($ 1,000.00, 500.00, "5,350.00",$860.00)
+- Customer names sometimes have , LLC added 
