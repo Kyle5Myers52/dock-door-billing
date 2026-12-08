@@ -29,3 +29,14 @@
 - Total of 229 invoices
 - 26 out of 229 have a blank memo
 - 56 out of 229 invoices have no WO number: 26 blank memos plus 30 'service' memos with only a description.
+
+###### customers_old_system.csv
+- States are written in different formats(Ohio, Oh, oh, OH, Indiana, Ky, Kentucky)
+- Some States have trailing spaces
+- Phone numbers are written in different formats (260-225-3938, 5028569346, +1 502 612 5844)
+- Some phones have extensions (x79)
+- Created Dates are in different formats (2021-05-05, 07/12/2021,)
+- Yes and No answers are written in different ways (Y, N, No, yes) and some blank
+- Noticed that there's a test customer log (C-TEST)
+- Same company listed twice with different CustIDs (e.g. Buckeye Cold Storage / Buckeye Cold Storage Inc., Redline Express LTL / REDLINE EXPRESS LTL)
+- 5 addresses appear twice, so 5 companies are listed twice (44 rows = 43 real + C-Test; 38 unique companies)
