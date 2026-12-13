@@ -42,3 +42,5 @@
 - 5 addresses appear twice, so 5 companies are listed twice (44 rows = 43 real + C-Test; 38 unique companies)
 - Same company listed twice (Bobs Appliance Outlet, Bluegrass Beverage Company)
 - 4 kinds of different suffixes (Inc./LLC, Co, Company)
+###### Client Answers
+- PM contract doesn't change billing
