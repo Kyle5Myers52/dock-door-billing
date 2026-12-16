@@ -44,7 +44,14 @@
 - 4 kinds of different suffixes (Inc./LLC, Co, Company)
 
 ## Client Answers
+- Warranty work and callbacks are free (not billable)
+- Repairs, PMs and installs are billable at $125/hr labor plus parts
+- Period is June–October 2026
+- Every call gets a WO number; the office is supposed to put it in the QuickBooks memo but doesn't always
+- Techs' Billed? column is unreliable
 - PM contract doesn't change billing
+- Service Call and Emergency Repair both count as Repair
+- If the notes column says warranty it's free even when the type says billable
 
 ## Type Groups
 
