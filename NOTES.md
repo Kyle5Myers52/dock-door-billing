@@ -17,7 +17,7 @@
 - 3 of them are completely blank, so there are 316 real calls
 - 24 rows have no work order number, but that includes the 3 blank ones. The real figure is 21 calls.
 
-#### quickbooks_invoices.csv
+## quickbooks_invoices.csv
 - Memo is in different formats (WO#24006, WO 24013, wo24027, Work order 24021, WO# 24029 - overhead door)
 - Some Memos are completely blank
 - Amount is in different formats ($ 1,000.00, 500.00, "5,350.00",$860.00)
@@ -25,12 +25,12 @@
 - SQLite import stores every column as text, so Amount and Hours need cleaning before any math
 - Duplicate invoice: 5212 and 5213 are both WO24153 (Northgate, $4,600, both Paid). Call log confirms one job = $4,600 (6 hrs x $125 + $3,850 parts). Possible $4,600 overcharge to flag for Dave.
 
-##### Counts from SQL
+### Counts from SQL
 - Total of 229 invoices
 - 26 out of 229 have a blank memo
 - 56 out of 229 invoices have no WO number: 26 blank memos plus 30 'service' memos with only a description.
 
-###### customers_old_system.csv
+## customers_old_system.csv
 - States are written in different formats(Ohio, Oh, oh, OH, Indiana, Ky, Kentucky)
 - Some States have trailing spaces
 - Phone numbers are written in different formats (260-225-3938, 5028569346, +1 502 612 5844)
@@ -42,5 +42,38 @@
 - 5 addresses appear twice, so 5 companies are listed twice (44 rows = 43 real + C-Test; 38 unique companies)
 - Same company listed twice (Bobs Appliance Outlet, Bluegrass Beverage Company)
 - 4 kinds of different suffixes (Inc./LLC, Co, Company)
-###### Client Answers
+
+## Client Answers
 - PM contract doesn't change billing
+
+## Type Groups
+
+### Repair
+- REPAIR - 28
+- Repair - 28
+- repair - 26
+
+### PM
+- PM - 21
+- Preventative Maintenance - 26
+- Preventive Maint - 27
+- pm - 13
+
+### Install
+- Install - 4
+- Installation - 8
+- install - 9
+
+### Warranty
+- Warranty - 7
+- WARRANTY - no charge - 15
+- warranty - 15
+
+### Callback
+- callback/recheck - 10
+- Call back - 8
+- Callback - 4
+
+### Ask Dave
+- Service Call - 40
+- Emergency Repair - 27
