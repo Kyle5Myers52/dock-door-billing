@@ -53,6 +53,7 @@
 - Service Call and Emergency Repair both count as Repair
 - If the notes column says warranty it's free even when the type says billable 
 - Checked, warranty only shows up in 37 rows, all of them warranty type
+- Dates that have no year are from 2026
 
 ## Type Groups
 
