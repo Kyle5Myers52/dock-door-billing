@@ -1,7 +1,7 @@
 # Data Issues
 
 ## tech_call_log.csv
-- Dates in mixed formats, some missing year
+- Dates in mixed formats, some missing year ( Jun 1, 2026-06-02, 06/06/2026, 6/2, 06-03)
 - Some rows missing work order numbers (e.g. Pioneer Feed and Grain)
 - Work order numbers have different formats, some start with WO, some start with #
 - Billed column is unreliable(Y, N, ?)
