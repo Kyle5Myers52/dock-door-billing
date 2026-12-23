@@ -12,6 +12,7 @@ type_map = {
     
     }
 shapes = ["%Y-%m-%d", "%m/%d/%Y", "%m/%d/%y", "%m/%d", "%b %d"] 
+seen = set()  # Initialize a set to track seen rows
 with open("data/raw/tech_call_log.csv") as f:
     reader = csv.reader(f)
     header = next(reader)  # Skip the header row
@@ -35,6 +36,9 @@ with open("data/raw/tech_call_log.csv") as f:
             if parsed.year == 1900:
                 parsed = parsed.replace(year=2026)
             row[0] = parsed.strftime("%Y-%m-%d")
+        if tuple(row) in seen:
+            continue  # Skip duplicate rows
+        seen.add(tuple(row))  # Add the row to the set of seen rows
         print(row)
 
 

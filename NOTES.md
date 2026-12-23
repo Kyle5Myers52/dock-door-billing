@@ -11,6 +11,7 @@
 - Extra spaces before and after names ( Tri-County Distribution, Fairfield Fulfillment  ).
 - Money in different formats $ ( 140.00 , $375.00, $ 85.00).
 - Warranty rows mixed in with billable ones
+- 4 exact duplicate rows removed (WO 24045, 24046, 24058, 24175); 312 rows after removing 3 blank and 4 duplicates
 
 ### Counts from SQL
 - The file has 319 rows
