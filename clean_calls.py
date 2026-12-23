@@ -16,6 +16,8 @@ with open("data/raw/tech_call_log.csv") as f:
     reader = csv.reader(f)
     header = next(reader)  # Skip the header row
     for row in reader:
+        if "".join(row).strip() == "":
+         continue  # Check if the row is not empty
         row[1] = row[1].strip().replace("#","").replace("WO","") 
         row[2] = row[2].strip().title() # Clean the third column (index 2)
         row[6] = row[6].replace("hrs","").strip() # Clean the seventh column (index 6)
