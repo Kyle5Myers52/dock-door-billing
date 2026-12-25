@@ -39,6 +39,6 @@ with open("data/raw/tech_call_log.csv") as f:
         if tuple(row) in seen:
             continue  # Skip duplicate rows
         seen.add(tuple(row))  # Add the row to the set of seen rows
-        print(row)
+        print(row[2])
 
 
