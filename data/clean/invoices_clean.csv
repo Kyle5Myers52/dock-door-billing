@@ -1,0 +1,230 @@
+Num,Date,Customer,Memo,Amount,Status,WO
+5101,06/02/2026,Tri-County Distribution,Work order 24001,640.00,Open,24001
+5102,06/03/2026,Twin Rivers Seafood,Work order 24003,187.50,Paid,24003
+5103,06/03/2026,Buckeye Cold Storage,wo24005,460.00,Paid,24005
+5104,06/07/2026,Pioneer Feed & Grain,wo24007,375.00,Paid,24007
+5105,06/09/2026,Clearwater Bottling,WO 24011,595.00,Paid,24011
+5106,06/10/2026,Oakridge Flooring Supply,,860.00,Paid,
+5107,06/11/2026,Ohio Valley Grocers,wo24017,375.00,Paid,24017
+5108,06/12/2026,Riverside Foods Warehouse,Work order 24020,312.50,Paid,24020
+5109,06/13/2026,Hoosier Logistics,dock shelter - WO24004,1235,Paid,24004
+5110,06/13/2026,Lakeshore Auto Parts DC,Work order 24023,390.00,Open,24023
+5111,06/14/2026,Bluegrass Beverage Co,Work order 24012,375.00,Open,24012
+5112,06/15/2026,Fairfield Fulfillment,WO#24006,390,Overdue,24006
+5113,06/15/2026,Valley Pharma Distributors,WO#24024,3150,Paid,24024
+5114,06/16/2026,Westside Lumber,wo24002,1000.00,Open,24002
+5115,06/16/2026,Prairie State Logistics,wo24027,735.00,Open,24027
+5116,06/17/2026,Crossroads Cartage,WO 24013,500.00,Overdue,24013
+5117,06/17/2026,Allen Paper Supply,Work order 24021,5350.00,Paid,24021
+5118,06/17/2026,Valley Pharma Distributors,WO# 24029 - overhead door,377.5,Overdue,24029
+5119,06/20/2026,Buckeye Cold Storage,,327.5,Open,
+5120,06/20/2026,Commonwealth Hardware,WO# 24015 - dock bumper,125.00,Paid,24015
+5121,06/20/2026,Summit Building Products,WO 24033,337.5,Paid,24033
+5122,06/20/2026,Sunrise Bakery Distribution,WO# 24039 - dock bumper,187.50,Overdue,24039
+5123,06/21/2026,Lakeshore Auto Parts DC,WO#24032,250.00,Paid,24032
+5124,06/21/2026,Twin Rivers Seafood,WO 24042,390.00,Paid,24042
+5125,06/22/2026,Great Lakes Freight Terminal,Work order 24025,625.00,Paid,24025
+5126,06/22/2026,Crossroads Cartage,,860.00,Overdue,
+5127,06/23/2026,Lakeshore Auto Parts DC,Work order 24037,250.00,Paid,24037
+5128,06/23/2026,Ironhorse Rail Transload,WO# 24044 - overhead door,187.50,Paid,24044
+5129,06/24/2026,Twin Rivers Seafood,dock seal - WO24034,562.50,Paid,24034
+5130,06/25/2026,Eastgate Medical Supply,overhead door service,400.00,Paid,
+5131,06/26/2026,Hoosier Logistics,high speed door - WO24030,765.00,Paid,24030
+5132,06/27/2026,Great Lakes Freight Terminal,,345.00,Paid,
+5133,06/27/2026,Eastgate Medical Supply,WO# 24035 - dock leveler,312.50,Open,24035
+5134,06/27/2026,Ohio Valley Grocers,high speed door - WO24043,1110.00,Paid,24043
+5135,06/27/2026,Prairie State Logistics,dock leveler service,4400.00,Paid,
+5136,06/30/2026,Great Lakes Freight Terminal,high speed door service,4600.00,Paid,
+5137,07/02/2026,Central Ohio Beverage,door opener - WO24049,125.00,Paid,24049
+5138,07/02/2026,Allen Paper Supply,WO# 24053 - high speed door,210.00,Paid,24053
+5139,07/02/2026,Northgate Industrial Park,,210.00,Paid,
+5140,07/04/2026,Eastgate Medical Supply,,595,Paid,
+5141,07/05/2026,Westside Lumber,overhead door service,125.00,Paid,
+5142,07/05/2026,Atlas Moving & Storage,Work order 24055,272.50,Paid,24055
+5143,07/08/2026,Pioneer Feed & Grain,wo24067,562.50,Open,24067
+5144,07/09/2026,Lakeshore Auto Parts DC,Work order 24061,187.50,Paid,24061
+5145,07/09/2026,Midwest Pet Supply,WO 24062,1110,Paid,24062
+5146,07/10/2026,Buckeye Cold Storage,,735.00,Paid,
+5147,07/11/2026,Ironhorse Rail Transload,WO#24060,460.00,Paid,24060
+5148,07/12/2026,Tri-County Distribution,dock leveler service,375.00,Paid,
+5149,07/12/2026,Twin Rivers Seafood,Work order 24073,125.00,Paid,24073
+5150,07/12/2026,Oakridge Flooring Supply,WO# 24074 - vehicle restraint,640,Paid,24074
+5151,07/12/2026,Sunrise Bakery Distribution,WO 24078,860.00,Paid,24078
+5152,07/13/2026,Union Cold Chain,wo24071,150.00,Paid,24071
+5153,07/13/2026,Central Ohio Beverage,Work order 24075,312.50,Paid,24075
+5154,07/13/2026,Ironhorse Rail Transload,Work order 24076,210.00,Open,24076
+5155,07/14/2026,Midwest Pet Supply,overhead door service,625.00,Paid,
+5156,07/14/2026,Bluegrass Beverage Co,dock leveler service,595,Paid,
+5157,07/14/2026,Maple Leaf Packaging,WO#24080,797.50,Overdue,24080
+5158,07/15/2026,Maple Leaf Packaging,Work order 24070,500.00,Overdue,24070
+5159,07/16/2026,Midwest Pet Supply,dock shelter - WO24064,8900.00,Paid,24064
+5160,07/17/2026,REDLINE EXPRESS LTL,wo24077,797.5,Paid,24077
+5161,07/17/2026,Commonwealth Hardware,WO# 24086 - dock leveler,165.00,Paid,24086
+5162,07/18/2026,Maple Leaf Packaging,door opener - WO24091,315.00,Paid,24091
+5163,07/20/2026,Fairfield Fulfillment,dock seal service,710.00,Paid,
+5164,07/20/2026,Riverside Foods Warehouse,WO#24089,375.00,Paid,24089
+5165,07/21/2026,Harmon Furniture Warehouse,vehicle restraint - WO24068,500.00,Paid,24068
+5166,07/21/2026,Hoosier Logistics,WO#24096,375.00,Overdue,24096
+5167,07/22/2026,Ironhorse Rail Transload,vehicle restraint service,150.00,Paid,
+5168,07/24/2026,Pioneer Feed & Grain,high speed door - WO24100,407.50,Paid,24100
+5169,07/25/2026,Fairfield Fulfillment,Work order 24087,265.00,Paid,24087
+5170,07/26/2026,Crossroads Cartage,,1110.00,Overdue,
+5171,07/26/2026,Summit Building Products,WO# 24102 - dock shelter,335,Paid,24102
+5172,07/28/2026,Fairfield Fulfillment,door opener service,250.00,Paid,
+5173,07/28/2026,Keystone Plastics,wo24092,500.00,Paid,24092
+5174,07/28/2026,Allen Paper Supply,WO# 24103 - dock shelter,1000.00,Paid,24103
+5175,07/29/2026,Bluegrass Beverage Co,dock shelter - WO24082,415.00,Paid,24082
+5176,07/30/2026,Union Cold Chain,WO# 24101 - vehicle restraint,985.00,Paid,24101
+5177,07/30/2026,Buckeye Cold Storage,,470.00,Overdue,
+5178,07/30/2026,Union Cold Chain,Credit - discount WO 24101,-98.50,Paid,24101
+5179,08/02/2026,Valley Pharma Distributors,Work order 24112,845.00,Open,24112
+5180,08/02/2026,Twin Rivers Seafood,WO# 24113 - high speed door,1000.00,Open,24113
+5181,08/03/2026,Fairfield Fulfillment,WO 24093,315.00,Open,24093
+5182,08/03/2026,Buckeye Cold Storage,wo24105,440.00,Paid,24105
+5183,08/04/2026,Fairfield Fulfillment,high speed door - WO24095,265.00,Paid,24095
+5184,08/04/2026,Bob's Appliance Outlet,dock bumper - WO24109,187.50,Paid,24109
+5185,08/04/2026,Trident Electrical Supply,,562.5,Paid,
+5186,08/05/2026,Keystone Plastics,wo24119,275.00,Paid,24119
+5187,08/05/2026,Buckeye Cold Storage,,845,Paid,
+5188,08/07/2026,Granite Tire Distributors,WO# 24110 - overhead door,7200.00,Paid,24110
+5189,08/07/2026,Crossroads Cartage,,275.00,Paid,
+5190,08/07/2026,Valley Pharma Distributors,Work order 24130,250,Overdue,24130
+5191,08/08/2026,Prairie State Logistics,wo24129,845.00,Open,24129
+5192,08/09/2026,Northgate Industrial Park,vehicle restraint service,640,Paid,
+5193,08/10/2026,Granite Tire Distributors,dock shelter - WO24104,515.00,Paid,24104
+5194,08/10/2026,Allen Paper Supply,,6450.00,Paid,
+5195,08/10/2026,Trident Electrical Supply,WO# 24125 - dock seal,187.50,Paid,24125
+5196,08/10/2026,Liberty Office Products,,750.00,Paid,
+5197,08/11/2026,Midwest Pet Supply,vehicle restraint service,187.50,Paid,
+5198,08/11/2026,Central Ohio Beverage,high speed door - WO24139,710.00,Paid,24139
+5199,08/12/2026,Fairfield Fulfillment,dock leveler service,315.00,Overdue,
+5200,08/13/2026,Summit Building Products,Work order 24118,252.50,Paid,24118
+5201,08/13/2026,Riverside Foods Warehouse,wo24140,187.5,Paid,24140
+5202,08/14/2026,Great Lakes Freight Terminal,wo24111,315.00,Open,24111
+5203,08/15/2026,Buckeye Cold Storage,dock shelter - WO24136,415.00,Paid,24136
+5204,08/16/2026,Oakridge Flooring Supply,dock seal - WO24142,640,Paid,24142
+5205,08/16/2026,Pioneer Feed & Grain,WO 24151,227.50,Paid,24151
+5206,08/17/2026,Liberty Office Products,WO#24120,375.00,Paid,24120
+5207,08/17/2026,Trident Electrical Supply,wo24122,250.00,Paid,24122
+5208,08/17/2026,Lakeshore Auto Parts DC,WO# 24134 - vehicle restraint,640.00,Open,24134
+5209,08/17/2026,Crossroads Cartage,overhead door - WO24135,400.00,Overdue,24135
+5210,08/17/2026,Buckeye Cold Storage,door opener - WO24148,440.00,Paid,24148
+5211,08/17/2026,Buckeye Cold Storage,overhead door - WO24152,845.00,Paid,24152
+5212,08/18/2026,Northgate Industrial Park,dock seal - WO24153,4600.00,Paid,24153
+5213,08/18/2026,Northgate Industrial Park,dock seal - WO24153,4600.00,Paid,24153
+5214,08/19/2026,Liberty Office Products,vehicle restraint service,1000.00,Paid,
+5215,08/20/2026,Twin Rivers Seafood,WO#24159,272.50,Paid,24159
+5216,08/21/2026,REDLINE EXPRESS LTL,Work order 24160,250.00,Paid,24160
+5217,08/21/2026,Heartland Produce,WO 24164,390.00,Paid,24164
+5218,08/21/2026,Great Lakes Freight Terminal,,290.00,Paid,
+5219,08/22/2026,Riverside Foods Warehouse,WO# 24154 - dock shelter,875.00,Open,24154
+5220,08/22/2026,Crossroads Cartage,,4600,Paid,
+5221,08/22/2026,Prairie State Logistics,dock leveler service,640.00,Open,
+5222,08/23/2026,Kroft Steel Service,WO# 24146 - dock seal,3150.00,Paid,24146
+5223,08/23/2026,REDLINE EXPRESS LTL,wo24162,1000.00,Paid,24162
+5224,08/23/2026,Summit Building Products,WO 24168,720.00,Paid,24168
+5225,08/24/2026,Summit Building Products,dock shelter service,562.50,Paid,
+5226,08/24/2026,Clearwater Bottling,WO 24161,315.00,Open,24161
+5227,08/25/2026,Allen Paper Supply,,250.00,Paid,
+5228,08/27/2026,Hoosier Logistics,WO 24145,187.50,Paid,24145
+5229,08/27/2026,Atlas Moving & Storage,wo24147,3900.00,Paid,24147
+5230,08/27/2026,Liberty Office Products,wo24158,375.00,Paid,24158
+5231,08/27/2026,Liberty Office Products,,460.00,Paid,
+5232,08/30/2026,Prairie State Logistics,WO 24163,985.00,Paid,24163
+5233,08/31/2026,Great Lakes Freight Terminal,wo24175,710.00,Paid,24175
+5234,09/01/2026,Hoosier Logistics,Work order 24177,985.00,Paid,24177
+5235,09/01/2026,Prairie State Logistics,WO# 24181 - vehicle restraint,315,Paid,24181
+5236,09/02/2026,Commonwealth Hardware,wo24183,720.00,Open,24183
+5237,09/03/2026,Fairfield Fulfillment,WO#24185,470.00,Paid,24185
+5238,09/04/2026,Oakridge Flooring Supply,WO#24165,150.00,Open,24165
+5239,09/06/2026,Twin Rivers Seafood,dock seal service,377.50,Paid,
+5240,09/07/2026,Heartland Produce,wo24190,125.00,Paid,24190
+5241,09/08/2026,Prairie State Logistics,WO#24201,275.00,Open,24201
+5242,09/10/2026,Sunrise Bakery Distribution,dock seal - WO24186,9900.00,Paid,24186
+5243,09/10/2026,Midwest Pet Supply,dock bumper service,710.00,Paid,
+5244,09/10/2026,Eastgate Medical Supply,overhead door - WO24194,1110.00,Paid,24194
+5245,09/10/2026,Trident Electrical Supply,WO# 24200 - overhead door,710.00,Open,24200
+5246,09/10/2026,Oakridge Flooring Supply,dock bumper - WO24202,375.00,Paid,24202
+5247,09/11/2026,Kroft Steel Service,high speed door service,345.00,Overdue,
+5248,09/12/2026,Trident Electrical Supply,wo24182,187.50,Overdue,24182
+5249,09/12/2026,REDLINE EXPRESS LTL,dock bumper - WO24197,250.00,Open,24197
+5250,09/12/2026,Valley Pharma Distributors,,210.00,Open,
+5251,09/12/2026,Northgate Industrial Park,door opener - WO24210,500.00,Paid,24210
+5252,09/13/2026,Liberty Office Products,dock bumper service,440.00,Overdue,
+5253,09/16/2026,Summit Building Products,,845.00,Open,
+5254,09/17/2026,Prairie State Logistics,WO# 24198 - dock seal,150.00,Open,24198
+5255,09/17/2026,Midwest Pet Supply,Work order 24209,470.00,Paid,24209
+5256,09/17/2026,Harmon Furniture Warehouse,,250.00,Paid,
+5257,09/17/2026,Midwest Pet Supply,wo24214,440.00,Paid,24214
+5258,09/18/2026,Eastgate Medical Supply,WO# 24216 - dock shelter,460.00,Paid,24216
+5259,09/19/2026,Northgate Industrial Park,door opener service,375.00,Open,
+5260,09/19/2026,REDLINE EXPRESS LTL,,290.00,Paid,
+5261,09/19/2026,Central Ohio Beverage,Work order 24195,985.00,Paid,24195
+5262,09/19/2026,Riverside Foods Warehouse,WO# 24218 - dock leveler,400.00,Paid,24218
+5263,09/20/2026,Maple Leaf Packaging,wo24225,765,Open,24225
+5264,09/20/2026,Prairie State Logistics,vehicle restraint service,640.00,Paid,
+5265,09/21/2026,Ohio Valley Grocers,WO# 24226 - high speed door,312.50,Open,24226
+5266,09/22/2026,Sunrise Bakery Distribution,WO# 24221 - overhead door,765.00,Open,24221
+5267,09/24/2026,Heartland Produce,,377.50,Paid,
+5268,09/25/2026,REDLINE EXPRESS LTL,,860.00,Overdue,
+5269,09/25/2026,Westside Lumber,wo24234,1235.00,Paid,24234
+5270,09/26/2026,Prairie State Logistics,WO# 24207 - dock shelter,250.00,Open,24207
+5271,09/27/2026,Liberty Office Products,WO#24233,390.00,Paid,24233
+5272,09/27/2026,Trident Electrical Supply,WO# 24236 - vehicle restraint,187.50,Paid,24236
+5273,09/28/2026,Tri-County Distribution,Work order 24224,1110.00,Open,24224
+5274,09/28/2026,Liberty Office Products,WO#24241,595.00,Paid,24241
+5275,09/29/2026,Pioneer Feed & Grain,WO#24232,400.00,Paid,24232
+5276,09/29/2026,Liberty Office Products,WO 24240,227.5,Paid,24240
+5277,09/30/2026,Pioneer Feed & Grain,dock shelter - WO24250,275.00,Paid,24250
+5278,10/01/2026,Hoosier Logistics,wo24238,625.00,Paid,24238
+5279,10/01/2026,Summit Building Products,wo24251,797.50,Paid,24251
+5280,10/01/2026,Westside Lumber,WO# 24254 - dock bumper,8650.00,Paid,24254
+5281,10/03/2026,Great Lakes Freight Terminal,WO# 24228 - dock bumper,1235.00,Paid,24228
+5282,10/03/2026,Sunrise Bakery Distribution,Work order 24229,125.00,Paid,24229
+5283,10/04/2026,Buckeye Cold Storage,dock shelter service,315.00,Open,
+5284,10/05/2026,Bob's Appliance Outlet,,290.00,Paid,
+5285,10/06/2026,Central Ohio Beverage,dock shelter service,375.00,Paid,
+5286,10/06/2026,Commonwealth Hardware,WO# 24258 - door opener,440,Open,24258
+5287,10/07/2026,Kroft Steel Service,Work order 24260,9400.00,Overdue,24260
+5288,10/10/2026,Pioneer Feed & Grain,WO#24239,735.00,Paid,24239
+5289,10/10/2026,Summit Building Products,Work order 24243,165.00,Overdue,24243
+5290,10/10/2026,Westside Lumber,WO#24263,3400.00,Open,24263
+5291,10/10/2026,Granite Tire Distributors,Work order 24265,595,Paid,24265
+5292,10/11/2026,Crossroads Cartage,dock bumper service,377.5,Open,
+5293,10/13/2026,Sunrise Bakery Distribution,WO 24256,375.00,Paid,24256
+5294,10/13/2026,Maple Leaf Packaging,WO#24259,585.00,Open,24259
+5295,10/14/2026,Midwest Pet Supply,WO#24270,125.00,Overdue,24270
+5296,10/15/2026,Great Lakes Freight Terminal,dock seal - WO24268,710,Paid,24268
+5297,10/15/2026,Hoosier Logistics,WO# 24272 - door opener,375.00,Overdue,24272
+5298,10/16/2026,Ohio Valley Grocers,door opener service,625,Paid,
+5299,10/17/2026,Westside Lumber,wo24257,327.50,Paid,24257
+5300,10/19/2026,Bob's Appliance Outlet,Work order 24277,8650.00,Paid,24277
+5301,10/20/2026,Summit Building Products,vehicle restraint - WO24276,515.00,Open,24276
+5302,10/20/2026,Heartland Produce,Work order 24278,720.00,Paid,24278
+5303,10/20/2026,Oakridge Flooring Supply,wo24280,187.5,Open,24280
+5304,10/22/2026,Liberty Office Products,WO#24285,415.00,Paid,24285
+5305,10/23/2026,Oakridge Flooring Supply,dock shelter - WO24293,375.00,Paid,24293
+5306,10/24/2026,Eastgate Medical Supply,,250.00,Paid,
+5307,10/25/2026,Commonwealth Hardware,WO 24282,8650.00,Paid,24282
+5308,10/26/2026,Fairfield Fulfillment,wo24289,515,Paid,24289
+5309,10/26/2026,Riverside Foods Warehouse,WO 24295,860.00,Paid,24295
+5310,10/26/2026,Northgate Industrial Park,door opener service,875.00,Overdue,
+5311,10/29/2026,Atlas Moving & Storage,dock seal - WO24279,250.00,Overdue,24279
+5312,10/29/2026,Bluegrass Beverage Co,dock bumper - WO24297,375.00,Paid,24297
+5313,10/29/2026,Pioneer Feed & Grain,dock leveler service,250.00,Paid,
+5314,10/30/2026,Bob's Appliance Outlet,WO 24287,190.00,Paid,24287
+5315,10/30/2026,Liberty Office Products,WO#24292,250.00,Paid,24292
+5316,10/30/2026,Atlas Moving & Storage,WO#24299,515.00,Paid,24299
+5317,10/31/2026,Kroft Steel Service,WO# 24275 - overhead door,275.00,Paid,24275
+5318,10/31/2026,Bob's Appliance Outlet,Work order 24284,500.00,Open,24284
+5319,10/31/2026,Kroft Steel Service,WO# 24304 - door opener,5350.00,Overdue,24304
+5320,11/01/2026,Allen Paper Supply,door opener - WO24308,640.00,Open,24308
+5321,11/01/2026,Great Lakes Freight Terminal,wo24312,312.50,Paid,24312
+5322,11/02/2026,Tri-County Distribution,vehicle restraint service,315.00,Open,
+5323,11/05/2026,Clearwater Bottling,wo24286,625.00,Paid,24286
+5324,11/05/2026,Trident Electrical Supply,wo24311,6450.00,Paid,24311
+5325,11/06/2026,Atlas Moving & Storage,WO 24290,720.00,Open,24290
+5326,11/07/2026,Tri-County Distribution,door opener - WO24300,375.00,Paid,24300
+5327,11/07/2026,Pioneer Feed & Grain,dock seal service,500.00,Paid,
+5328,11/12/2026,Bob's Appliance Outlet,WO# 24306 - dock shelter,250,Paid,24306
+5329,11/13/2026,Pioneer Feed & Grain,Work order 24307,407.50,Paid,24307
