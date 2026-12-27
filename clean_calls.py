@@ -46,6 +46,7 @@ customer_map = {
 
 shapes = ["%Y-%m-%d", "%m/%d/%Y", "%m/%d/%y", "%m/%d", "%b %d"] 
 seen = set()  # Initialize a set to track seen rows
+clean_rows = []  # Initialize a list to store cleaned rows
 with open("data/raw/tech_call_log.csv") as f:
     reader = csv.reader(f)
     header = next(reader)  # Skip the header row
@@ -73,6 +74,10 @@ with open("data/raw/tech_call_log.csv") as f:
         if tuple(row) in seen:
             continue  # Skip duplicate rows
         seen.add(tuple(row))  # Add the row to the set of seen rows
-        print(row[2])
-
+        clean_rows.append(row)
+print(len(clean_rows))
+with open("data/clean/calls_clean.csv", "w", newline="") as f:
+    writer = csv.writer(f)
+    writer.writerow(header)  # Write the header row
+    writer.writerows(clean_rows)  # Write all cleaned rows
 

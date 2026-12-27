@@ -1,0 +1,313 @@
+Date,WO #,Customer,Tech,Type,Notes,Hours,Parts $,Billed?
+2026-06-01,24001,Tri-County Distribution,J. Harris,repair,dock seal stuck open,4,140.00,N
+2026-06-02,24002,Westside Lumber,Steve,repair,overhead door won't close,,375.00,
+2026-06-02,24003,Twin Rivers Seafood,Steve,repair,dock shelter won't close,1.5,,
+2026-06-03,24004,Hoosier Logistics,Ray K,repair,replaced cable on dock shelter,5,610.00,N
+2026-06-03,24005,Buckeye Cold Storage,Darnell W.,repair,overhead door hit by truck,3,85.00,
+2026-06-05,24006,Fairfield Fulfillment,Steve,repair,dock bumper won't close,2,140.00,Y
+2026-06-06,,Pioneer Feed & Grain,Darnell W.,pm,PM checklist done,3,,yes
+2026-06-06,24008,Sunrise Bakery Distribution,Chris P,warranty,warranty replacement dock leveler,3,180.00,?
+2026-06-06,24009,Harmon Furniture Warehouse,Steve,warranty,warranty - dock seal motor,2,180.00,Y
+2026-06-06,24010,Buckeye Cold Storage,Darnell W.,repair,hydraulic leak on dock seal,1.5,140.00,N
+2026-06-08,,Clearwater Bottling,Tony Delgado,repair,replaced cable on high speed door,3,220.00,?
+2026-06-09,24012,Bluegrass Beverage Co,J. Harris,repair,overhead door hit by truck,3,,?
+2026-06-10,24013,Crossroads Cartage,J. Harris,repair,dock bumper stuck open,4,0.00,yes
+2026-06-10,24014,Oakridge Flooring Supply,Luis M.,repair,high speed door won't close,2,610.00,?
+2026-06-10,,Commonwealth Hardware,Luis M.,repair,hydraulic leak on dock bumper,1,,N
+2026-06-10,24016,Prairie State Logistics,Luis M.,warranty,warranty - dock bumper motor,1,450,?
+2026-06-11,24017,Ohio Valley Grocers,Luis M.,repair,dock seal won't close,3,,yes
+2026-06-11,,Bob's Appliance Outlet,Luis M.,warranty,warranty - vehicle restraint motor,,450.00,N
+2026-06-11,24019,Eastgate Medical Supply,Tony Delgado,pm,annual PM all doors,3,25.00,yes
+2026-06-12,24020,Riverside Foods Warehouse,Steve,pm,lubed and adjusted high speed door,2.5,0.00,?
+2026-06-12,24021,Allen Paper Supply,Mike R.,install,install dock leveler dock 4,12,3850.00,Y
+2026-06-13,24022,Maple Leaf Packaging,Steve,warranty,warranty replacement dock seal,2,180.00,Y
+2026-06-13,24023,Lakeshore Auto Parts DC,Luis M.,repair,dock seal stuck open,2,140,yes
+2026-06-13,24024,Valley Pharma Distributors,Ray K,install,installed new dock bumper,6,2400.00,
+2026-06-15,24025,Great Lakes Freight Terminal,J. Harris,repair,dock seal won't close,2,375.00,Y
+2026-06-15,24026,Clearwater Bottling,Mike R.,warranty,warranty - dock seal motor,2,450.00,N
+2026-06-16,24027,Prairie State Logistics,Chris P,repair,door opener won't close,1,610.00,
+2026-06-16,24028,Ironhorse Rail Transload,Chris P,callback,return visit overhead door still noisy,0.5,,
+2026-06-16,24029,Valley Pharma Distributors,Luis M.,pm,PM checklist done,2.5,65.00,N
+2026-06-16,24030,Hoosier Logistics,Steve,repair,high speed door won't close,5,140,yes
+2026-06-17,24031,Great Lakes Freight Terminal,Luis M.,repair,high speed door won't close,1,220.00,Y
+2026-06-18,24032,Lakeshore Auto Parts DC,Luis M.,pm,lubed and adjusted dock seal,2,0.00,
+2026-06-19,,Summit Building Products,Tony Delgado,pm,annual PM all doors,2.5,25.00,N
+2026-06-19,24034,Twin Rivers Seafood,Mike R.,repair,replaced springs on dock seal,1.5,375.00,
+2026-06-20,24035,Eastgate Medical Supply,Mike R.,pm,PM - replaced worn dock leveler parts,2.5,0.00,yes
+2026-06-20,24036,Granite Tire Distributors,Chris P,warranty,warranty - high speed door motor,3,180.00,N
+2026-06-20,24037,Lakeshore Auto Parts DC,Mike R.,repair,overhead door won't close,2,,Y
+2026-06-20,24038,Eastgate Medical Supply,Mike R.,repair,overhead door stuck open,3,220.00,yes
+2026-06-20,24039,Sunrise Bakery Distribution,Steve,pm,PM checklist done,1.5,0.00,
+2026-06-20,24040,Crossroads Cartage,Mike R.,repair,vehicle restraint stuck open,2,610.00,
+2026-06-20,24041,Fairfield Fulfillment,Luis M.,warranty,warranty - dock bumper motor,2,450.00,N
+2026-06-20,,Twin Rivers Seafood,Ray K,repair,hydraulic leak on dock leveler,2,140.00,?
+2026-06-22,24043,Ohio Valley Grocers,Luis M.,repair,high speed door hit by truck,4,610.00,?
+2026-06-22,24044,Ironhorse Rail Transload,Luis M.,repair,overhead door hit by truck,1.5,,?
+2026-06-22,24045,Granite Tire Distributors,Tony Delgado,repair,hydraulic leak on high speed door,4,85.00,Y
+2026-06-22,24046,Prairie State Logistics,Tony Delgado,install,new dock leveler x2,16,2400.00,
+2026-06-25,24047,Westside Lumber,Luis M.,pm,annual PM all doors,1,,Y
+2026-06-27,24048,Maple Leaf Packaging,Mike R.,callback,recheck door opener from last week,0.5,,yes
+2026-06-29,24049,Central Ohio Beverage,Mike R.,pm,lubed and adjusted door opener,1,0.00,
+2026-06-30,24050,Midwest Pet Supply,Chris P,repair,hydraulic leak on overhead door,2,375.00,
+2026-06-30,24051,Harmon Furniture Warehouse,Ray K,callback,recheck door opener from last week,1.5,0.00,yes
+2026-06-30,24052,Great Lakes Freight Terminal,J. Harris,install,installed new high speed door,6,3850.00,N
+2026-07-01,24053,Allen Paper Supply,Chris P,repair,high speed door hit by truck,1,85.00,N
+2026-07-01,24054,Northgate Industrial Park,Darnell W.,repair,dock leveler hit by truck,1,85.00,
+2026-07-02,24055,Atlas Moving & Storage,Steve,repair,high speed door stuck open,1.5,85.00,
+2026-07-03,24056,Buckeye Cold Storage,Mike R.,repair,vehicle restraint stuck open,1,610,N
+2026-07-03,24057,Tri-County Distribution,J. Harris,pm,lubed and adjusted vehicle restraint,3,65.00,Y
+2026-07-04,24058,Pioneer Feed & Grain,Tony Delgado,warranty,warranty - door opener motor,3,180.00,N
+2026-07-04,24059,REDLINE EXPRESS LTL,Luis M.,warranty,warranty replacement high speed door,1,0.00,
+2026-07-04,24060,Ironhorse Rail Transload,Darnell W.,repair,replaced cable on dock seal,3,85,
+2026-07-04,24061,Lakeshore Auto Parts DC,Luis M.,repair,replaced springs on dock seal,1.5,,
+2026-07-04,24062,Midwest Pet Supply,J. Harris,repair,replaced cable on overhead door,4,610.00,
+2026-07-06,24063,Bluegrass Beverage Co,Tony Delgado,warranty,warranty - dock shelter motor,2,180.00,
+2026-07-06,24064,Midwest Pet Supply,Mike R.,install,new dock shelter x2,8,7900.00,N
+2026-07-07,24065,Crossroads Cartage,Ray K,warranty,warranty replacement vehicle restraint,2,,?
+2026-07-07,24066,Commonwealth Hardware,Tony Delgado,callback,return visit door opener still noisy,1,,Y
+2026-07-07,24067,Pioneer Feed & Grain,Luis M.,repair,replaced cable on door opener,1.5,375.00,
+2026-07-07,24068,Harmon Furniture Warehouse,Chris P,repair,vehicle restraint hit by truck,1,375.00,yes
+2026-07-08,24069,Pioneer Feed & Grain,Steve,repair,vehicle restraint stuck open,1.5,,Y
+2026-07-08,24070,Maple Leaf Packaging,Tony Delgado,repair,dock seal hit by truck,1,375.00,Y
+2026-07-08,24071,Union Cold Chain,Darnell W.,pm,annual PM all doors,1,25.00,Y
+2026-07-09,24072,Tri-County Distribution,Tony Delgado,pm,lubed and adjusted dock leveler,3,0.00,yes
+2026-07-09,24073,Twin Rivers Seafood,J. Harris,repair,high speed door hit by truck,1,,yes
+2026-07-09,24074,Oakridge Flooring Supply,Darnell W.,repair,vehicle restraint won't close,4,140.00,N
+2026-07-10,24075,Central Ohio Beverage,Darnell W.,pm,lubed and adjusted overhead door,2.5,,?
+2026-07-10,24076,Ironhorse Rail Transload,Tony Delgado,repair,vehicle restraint won't close,1,85.00,Y
+2026-07-10,24077,REDLINE EXPRESS LTL,Steve,repair,overhead door won't close,1.5,610.00,
+2026-07-11,24078,Sunrise Bakery Distribution,Steve,repair,overhead door stuck open,2,610.00,yes
+2026-07-13,24079,Bluegrass Beverage Co,Tony Delgado,repair,replaced cable on dock leveler,3,220.00,N
+2026-07-14,,Maple Leaf Packaging,J. Harris,repair,high speed door hit by truck,1.5,610.00,N
+2026-07-14,24081,Ohio Valley Grocers,Tony Delgado,repair,replaced springs on dock bumper,2,140.00,N
+2026-07-15,24082,Bluegrass Beverage Co,Mike R.,pm,annual PM all doors,3,40.00,
+2026-07-15,24083,Ironhorse Rail Transload,J. Harris,pm,annual PM all doors,1,25.00,
+2026-07-15,24084,Union Cold Chain,Steve,warranty,warranty replacement high speed door,1,0.00,
+2026-07-15,24085,Fairfield Fulfillment,Darnell W.,repair,dock seal stuck open,5,85.00,?
+2026-07-15,24086,Commonwealth Hardware,Mike R.,pm,PM checklist done,1,40.00,Y
+2026-07-15,24087,Fairfield Fulfillment,Tony Delgado,repair,replaced springs on dock leveler,1,140.00,Y
+2026-07-17,24088,Tri-County Distribution,Tony Delgado,repair,dock leveler hit by truck,2,85,
+2026-07-18,24089,Riverside Foods Warehouse,Chris P,repair,hydraulic leak on dock seal,3,0.00,
+2026-07-18,24090,Fairfield Fulfillment,Luis M.,pm,PM - replaced worn door opener parts,2,0.00,
+2026-07-18,24091,Maple Leaf Packaging,Darnell W.,pm,PM checklist done,2,65.00,
+2026-07-18,24092,Keystone Plastics,Steve,repair,dock shelter won't close,1,375.00,N
+2026-07-20,24093,Fairfield Fulfillment,Tony Delgado,pm,PM checklist done,2,65.00,Y
+2026-07-21,24094,Commonwealth Hardware,Darnell W.,warranty,warranty - dock leveler motor,1,450.00,N
+2026-07-21,24095,Fairfield Fulfillment,Ray K,repair,high speed door won't close,,140.00,N
+2026-07-21,24096,Hoosier Logistics,Tony Delgado,pm,annual PM all doors,3,0.00,N
+2026-07-22,24097,Westside Lumber,Chris P,pm,PM - replaced worn vehicle restraint parts,1,65.00,yes
+2026-07-22,24098,Kroft Steel Service,Steve,warranty,warranty - door opener motor,2,180.00,?
+2026-07-23,24099,Crossroads Cartage,Chris P,repair,high speed door won't close,4,610.00,
+2026-07-23,24100,Pioneer Feed & Grain,Darnell W.,repair,hydraulic leak on high speed door,1.5,220.00,
+2026-07-23,24101,Union Cold Chain,Tony Delgado,repair,hydraulic leak on vehicle restraint,3,610.00,
+2026-07-24,24102,Summit Building Products,Mike R.,repair,replaced cable on dock shelter,2,85.00,
+2026-07-25,,Allen Paper Supply,Darnell W.,repair,dock shelter stuck open,5,375.00,
+2026-07-27,24104,Granite Tire Distributors,Ray K,repair,dock shelter stuck open,3,140.00,
+2026-07-27,24105,Buckeye Cold Storage,Luis M.,pm,lubed and adjusted door opener,3,65.00,
+2026-07-27,24106,Allen Paper Supply,Tony Delgado,install,new dock leveler x2,10,5200.00,
+2026-07-27,24107,Buckeye Cold Storage,Steve,repair,replaced springs on vehicle restraint,2,220.00,
+2026-07-28,24108,Bluegrass Beverage Co,Ray K,pm,annual PM all doors,2,65.00,
+2026-07-28,24109,Bob's Appliance Outlet,Mike R.,pm,PM checklist done,1.5,,?
+2026-07-28,24110,Granite Tire Distributors,Ray K,install,install overhead door dock 4,16,5200.00,N
+2026-07-31,24111,Great Lakes Freight Terminal,Steve,pm,PM - replaced worn door opener parts,2,65.00,yes
+2026-07-31,24112,Valley Pharma Distributors,Tony Delgado,repair,hydraulic leak on vehicle restraint,5,220.00,
+2026-08-01,24113,Twin Rivers Seafood,Luis M.,repair,replaced cable on high speed door,5,375.00,
+2026-08-01,24114,Keystone Plastics,Luis M.,warranty,warranty replacement dock bumper,2,450.00,yes
+2026-08-01,24115,Riverside Foods Warehouse,Steve,install,new dock seal x2,6,2400.00,Y
+2026-08-01,24116,Trident Electrical Supply,J. Harris,repair,hydraulic leak on overhead door,1.5,375.00,yes
+2026-08-01,24117,Pioneer Feed & Grain,Steve,warranty,warranty replacement door opener,2,0,
+2026-08-03,24118,Summit Building Products,Steve,pm,PM checklist done,1.5,65.00,
+2026-08-03,24119,Keystone Plastics,Luis M.,pm,PM checklist done,2,25.00,Y
+2026-08-03,24120,Liberty Office Products,Chris P,repair,replaced springs on dock bumper,3,,?
+2026-08-03,24121,Buckeye Cold Storage,Tony Delgado,repair,dock leveler stuck open,5,220.00,yes
+2026-08-03,24122,Trident Electrical Supply,J. Harris,repair,replaced springs on door opener,2,,
+2026-08-04,24123,Kroft Steel Service,Chris P,repair,replaced cable on vehicle restraint,2,220.00,N
+2026-08-04,24124,Midwest Pet Supply,Tony Delgado,pm,PM checklist done,1.5,,
+2026-08-05,24125,Trident Electrical Supply,Steve,repair,hydraulic leak on dock seal,1.5,0.00,N
+2026-08-06,24126,Midwest Pet Supply,Chris P,warranty,warranty - dock shelter motor,2,,
+2026-08-07,24127,Crossroads Cartage,Ray K,pm,PM checklist done,2,25.00,?
+2026-08-07,24128,Granite Tire Distributors,Steve,repair,dock shelter stuck open,3,220.00,
+2026-08-07,24129,Prairie State Logistics,Ray K,repair,dock leveler stuck open,5,220.00,?
+2026-08-07,24130,Valley Pharma Distributors,Luis M.,repair,replaced cable on dock shelter,2,0.00,
+2026-08-07,24131,Fairfield Fulfillment,Ray K,pm,annual PM all doors,2,65.00,
+2026-08-08,24132,Northgate Industrial Park,Tony Delgado,repair,vehicle restraint stuck open,4,140.00,
+2026-08-08,24133,Bob's Appliance Outlet,Mike R.,callback,recheck dock seal from last week,1.5,,
+2026-08-10,24134,Lakeshore Auto Parts DC,J. Harris,repair,vehicle restraint hit by truck,4,140,N
+2026-08-10,24135,Crossroads Cartage,Luis M.,pm,lubed and adjusted overhead door,3,25.00,?
+2026-08-10,24136,Buckeye Cold Storage,J. Harris,pm,annual PM all doors,3,40.00,
+2026-08-10,24137,Eastgate Medical Supply,J. Harris,warranty,warranty - vehicle restraint motor,1,180.00,yes
+2026-08-10,24138,Liberty Office Products,Luis M.,repair,dock seal won't close,3,375.00,N
+2026-08-10,,Central Ohio Beverage,Luis M.,repair,high speed door hit by truck,5,85.00,
+2026-08-10,24140,Riverside Foods Warehouse,Luis M.,pm,PM checklist done,1.5,0,
+2026-08-11,24141,Eastgate Medical Supply,Steve,callback,recheck high speed door from last week,1,0.00,Y
+2026-08-11,,Oakridge Flooring Supply,Tony Delgado,repair,dock seal stuck open,4,140.00,?
+2026-08-12,24143,Pioneer Feed & Grain,Ray K,callback,return visit door opener still noisy,1,,
+2026-08-12,24144,Liberty Office Products,Luis M.,repair,hydraulic leak on vehicle restraint,5,375.00,yes
+2026-08-13,24145,Hoosier Logistics,Darnell W.,pm,PM checklist done,1.5,,?
+2026-08-13,24146,Kroft Steel Service,Luis M.,install,new dock seal x2,6,2400.00,
+2026-08-13,24147,Atlas Moving & Storage,Darnell W.,install,new dock shelter x2,12,2400.00,?
+2026-08-15,24148,Buckeye Cold Storage,Luis M.,pm,lubed and adjusted door opener,3,65.00,
+2026-08-15,24149,Allen Paper Supply,Ray K,pm,annual PM all doors,2,0.00,N
+2026-08-15,24150,Keystone Plastics,Mike R.,pm,lubed and adjusted high speed door,3,40.00,Y
+2026-08-15,24151,Pioneer Feed & Grain,Darnell W.,pm,PM - replaced worn vehicle restraint parts,1.5,40.00,
+2026-08-15,,Buckeye Cold Storage,Luis M.,repair,replaced cable on overhead door,5,220.00,N
+2026-08-15,24153,Northgate Industrial Park,Tony Delgado,install,new dock seal x2,6,3850.00,?
+2026-08-15,24154,Riverside Foods Warehouse,Luis M.,repair,replaced springs on dock shelter,,375.00,
+2026-08-17,24155,Crossroads Cartage,Luis M.,install,installed new door opener,6,3850.00,yes
+2026-08-17,24156,Prairie State Logistics,Mike R.,repair,replaced springs on dock leveler,4,140,
+2026-08-17,24157,Summit Building Products,Darnell W.,repair,replaced cable on dock shelter,1.5,375.00,N
+2026-08-17,,Liberty Office Products,Steve,pm,PM - replaced worn dock leveler parts,3,,?
+2026-08-18,24159,Twin Rivers Seafood,J. Harris,repair,replaced cable on vehicle restraint,1.5,85.00,?
+2026-08-19,24160,REDLINE EXPRESS LTL,Tony Delgado,pm,PM checklist done,2,0.00,Y
+2026-08-19,24161,Clearwater Bottling,Chris P,pm,PM - replaced worn high speed door parts,2,65,N
+2026-08-20,24162,REDLINE EXPRESS LTL,Chris P,repair,replaced cable on door opener,5,375.00,?
+2026-08-20,24163,Prairie State Logistics,Ray K,repair,hydraulic leak on dock shelter,3,610.00,yes
+2026-08-20,24164,Heartland Produce,Luis M.,repair,high speed door stuck open,2,140.00,Y
+2026-08-21,24165,Oakridge Flooring Supply,Luis M.,pm,PM checklist done,1,25.00,N
+2026-08-21,24166,Eastgate Medical Supply,Chris P,warranty,warranty - dock leveler motor,2,,
+2026-08-21,24167,Great Lakes Freight Terminal,Tony Delgado,pm,annual PM all doors,2,40.00,Y
+2026-08-22,24168,Summit Building Products,Luis M.,repair,hydraulic leak on dock bumper,4,220.00,yes
+2026-08-22,24169,Northgate Industrial Park,Darnell W.,repair,dock bumper won't close,2,610.00,Y
+2026-08-22,24170,Great Lakes Freight Terminal,Luis M.,callback,return visit high speed door still noisy,1,0,
+2026-08-24,24171,Fairfield Fulfillment,Mike R.,warranty,warranty replacement overhead door,1,180.00,
+2026-08-24,,Lakeshore Auto Parts DC,Steve,repair,door opener hit by truck,2,375.00,N
+2026-08-24,24173,Keystone Plastics,Luis M.,repair,dock seal hit by truck,5,375.00,?
+2026-08-25,24174,Keystone Plastics,Mike R.,callback,recheck overhead door from last week,1,,Y
+2026-08-26,24175,Great Lakes Freight Terminal,Ray K,repair,replaced springs on dock leveler,5,85.00,?
+2026-08-26,24176,Liberty Office Products,Ray K,repair,dock seal won't close,3,85.00,?
+2026-08-27,24177,Hoosier Logistics,J. Harris,repair,dock bumper hit by truck,3,610.00,Y
+2026-08-27,24178,Prairie State Logistics,Mike R.,repair,dock seal won't close,1,220.00,?
+2026-08-27,24179,Harmon Furniture Warehouse,Ray K,warranty,warranty - dock shelter motor,2,180.00,
+2026-08-27,24180,Ohio Valley Grocers,J. Harris,callback,return visit high speed door still noisy,1,,?
+2026-08-29,24181,Prairie State Logistics,Chris P,pm,PM checklist done,2,65.00,
+2026-08-29,24182,Trident Electrical Supply,Mike R.,pm,PM checklist done,1.5,,
+2026-08-31,24183,Commonwealth Hardware,Darnell W.,repair,replaced springs on high speed door,4,220,?
+2026-09-02,24184,Summit Building Products,J. Harris,warranty,warranty - dock bumper motor,3,,N
+2026-09-03,24185,Fairfield Fulfillment,Darnell W.,repair,high speed door won't close,2,220.00,
+2026-09-03,24186,Sunrise Bakery Distribution,Tony Delgado,install,install dock seal dock 4,,7900.00,
+2026-09-04,24187,Atlas Moving & Storage,Tony Delgado,callback,recheck high speed door from last week,1,,
+2026-09-05,,Northgate Industrial Park,Darnell W.,pm,PM - replaced worn door opener parts,3,,
+2026-09-05,24189,Midwest Pet Supply,Steve,repair,dock bumper stuck open,5,85.00,yes
+2026-09-05,24190,Heartland Produce,Luis M.,repair,dock seal hit by truck,1,0,
+2026-09-05,24191,Riverside Foods Warehouse,Ray K,callback,recheck dock shelter from last week,0.5,,?
+2026-09-05,24192,Maple Leaf Packaging,Tony Delgado,repair,replaced cable on overhead door,1.5,375,N
+2026-09-05,,REDLINE EXPRESS LTL,Darnell W.,pm,PM - replaced worn overhead door parts,2,40.00,?
+2026-09-05,24194,Eastgate Medical Supply,Ray K,repair,replaced cable on overhead door,,610.00,
+2026-09-05,24195,Central Ohio Beverage,Tony Delgado,repair,dock leveler won't close,3,610.00,
+2026-09-05,24196,Twin Rivers Seafood,Tony Delgado,pm,annual PM all doors,2.5,65.00,yes
+2026-09-07,24197,REDLINE EXPRESS LTL,Darnell W.,pm,PM checklist done,2,,
+2026-09-07,24198,Prairie State Logistics,J. Harris,pm,PM checklist done,1,25,Y
+2026-09-07,24199,Trident Electrical Supply,Chris P,callback,recheck dock leveler from last week,,0.00,
+2026-09-08,24200,Trident Electrical Supply,Mike R.,repair,replaced cable on overhead door,5,85.00,Y
+2026-09-08,24201,Prairie State Logistics,Steve,pm,PM checklist done,2,25.00,
+2026-09-08,24202,Oakridge Flooring Supply,Tony Delgado,pm,PM checklist done,3,,
+2026-09-08,24203,Oakridge Flooring Supply,Mike R.,warranty,warranty - high speed door motor,1,450.00,?
+2026-09-08,24204,Liberty Office Products,Tony Delgado,pm,lubed and adjusted dock bumper,3,65.00,yes
+2026-09-10,24205,Great Lakes Freight Terminal,Darnell W.,callback,recheck door opener from last week,0.5,,
+2026-09-11,24206,Kroft Steel Service,J. Harris,repair,hydraulic leak on high speed door,,220.00,?
+2026-09-12,24207,Prairie State Logistics,Ray K,pm,annual PM all doors,2,0,
+2026-09-12,24208,Valley Pharma Distributors,Darnell W.,repair,overhead door stuck open,1,85.00,N
+2026-09-12,24209,Midwest Pet Supply,Chris P,repair,high speed door stuck open,2,220.00,Y
+2026-09-12,24210,Northgate Industrial Park,Ray K,repair,door opener hit by truck,4,0.00,
+2026-09-14,24211,Harmon Furniture Warehouse,Ray K,pm,lubed and adjusted door opener,2,0.00,
+2026-09-14,24212,Heartland Produce,J. Harris,pm,lubed and adjusted vehicle restraint,2.5,65.00,yes
+2026-09-14,24213,Fairfield Fulfillment,Steve,pm,PM checklist done,2.5,25.00,N
+2026-09-14,24214,Midwest Pet Supply,Steve,pm,PM - replaced worn door opener parts,3,65.00,
+2026-09-15,24215,REDLINE EXPRESS LTL,Mike R.,repair,door opener won't close,2,610.00,
+2026-09-15,24216,Eastgate Medical Supply,Darnell W.,repair,replaced springs on dock shelter,3,85.00,?
+2026-09-15,24217,Summit Building Products,J. Harris,repair,replaced cable on dock bumper,5,220.00,Y
+2026-09-16,24218,Riverside Foods Warehouse,Chris P,pm,lubed and adjusted dock leveler,3,25,yes
+2026-09-16,24219,Atlas Moving & Storage,J. Harris,warranty,warranty replacement dock bumper,2,0.00,Y
+2026-09-17,,Valley Pharma Distributors,Mike R.,repair,high speed door stuck open,1,220.00,
+2026-09-17,24221,Sunrise Bakery Distribution,Ray K,repair,hydraulic leak on overhead door,5,140.00,
+2026-09-17,24222,Lakeshore Auto Parts DC,J. Harris,warranty,warranty - dock leveler motor,3,450.00,N
+2026-09-18,24223,Buckeye Cold Storage,Steve,callback,return visit vehicle restraint still noisy,1,,N
+2026-09-18,24224,Tri-County Distribution,Ray K,repair,replaced springs on high speed door,4,610.00,N
+2026-09-19,24225,Maple Leaf Packaging,J. Harris,repair,replaced cable on door opener,5,140.00,?
+2026-09-19,24226,Ohio Valley Grocers,Tony Delgado,pm,lubed and adjusted high speed door,2.5,0.00,
+2026-09-19,24227,Prairie State Logistics,Luis M.,repair,replaced springs on vehicle restraint,4,140,?
+2026-09-19,24228,Great Lakes Freight Terminal,Luis M.,repair,hydraulic leak on dock bumper,5,610.00,N
+2026-09-19,24229,Sunrise Bakery Distribution,Mike R.,repair,overhead door stuck open,1,0.00,
+2026-09-21,24230,Atlas Moving & Storage,J. Harris,warranty,warranty - high speed door motor,3,,?
+2026-09-22,,Ohio Valley Grocers,Luis M.,repair,door opener hit by truck,2,85.00,
+2026-09-22,,Pioneer Feed & Grain,Mike R.,pm,PM - replaced worn overhead door parts,3,25.00,yes
+2026-09-25,24233,Liberty Office Products,J. Harris,repair,dock shelter won't close,2,140.00,Y
+2026-09-25,24234,Westside Lumber,Tony Delgado,repair,replaced springs on dock shelter,5,610.00,
+2026-09-25,24235,Union Cold Chain,Chris P,callback,return visit dock seal still noisy,1,,
+2026-09-26,24236,Trident Electrical Supply,Luis M.,pm,annual PM all doors,1.5,,
+2026-09-26,24237,Sunrise Bakery Distribution,Chris P,pm,PM - replaced worn high speed door parts,3,40.00,yes
+2026-09-26,24238,Hoosier Logistics,Tony Delgado,repair,replaced cable on overhead door,5,0.00,?
+2026-09-26,24239,Pioneer Feed & Grain,J. Harris,repair,hydraulic leak on vehicle restraint,1,610,?
+2026-09-26,24240,Liberty Office Products,Darnell W.,pm,PM checklist done,1.5,40.00,Y
+2026-09-26,24241,Liberty Office Products,Chris P,repair,replaced cable on door opener,3,220.00,N
+2026-09-26,24242,Ironhorse Rail Transload,Steve,pm,PM checklist done,3,,N
+2026-09-26,24243,Summit Building Products,Luis M.,pm,lubed and adjusted dock seal,1,40.00,
+2026-09-28,24244,Valley Pharma Distributors,Luis M.,repair,replaced springs on vehicle restraint,5,140.00,
+2026-09-28,24245,Atlas Moving & Storage,Chris P,warranty,warranty replacement dock seal,2,0.00,yes
+2026-09-28,24246,Bob's Appliance Outlet,Darnell W.,pm,PM - replaced worn vehicle restraint parts,2,40,N
+2026-09-29,24247,Fairfield Fulfillment,Ray K,callback,return visit vehicle restraint still noisy,1.5,0.00,Y
+2026-09-29,24248,Buckeye Cold Storage,Steve,pm,PM - replaced worn dock shelter parts,2,65,
+2026-09-29,24249,Central Ohio Beverage,Mike R.,pm,lubed and adjusted dock shelter,3,,
+2026-09-30,24250,Pioneer Feed & Grain,Tony Delgado,pm,PM checklist done,2,25,
+2026-09-30,24251,Summit Building Products,J. Harris,repair,dock bumper won't close,1.5,610.00,
+2026-10-01,24252,Northgate Industrial Park,Darnell W.,callback,return visit dock leveler still noisy,1,,?
+2026-10-01,24253,Eastgate Medical Supply,Mike R.,warranty,warranty replacement dock bumper,2,450.00,Y
+2026-10-01,24254,Westside Lumber,Darnell W.,install,installed new dock bumper,6,7900.00,N
+2026-10-03,24255,Sunrise Bakery Distribution,Luis M.,warranty,warranty replacement overhead door,1,450.00,N
+2026-10-03,24256,Sunrise Bakery Distribution,Tony Delgado,repair,hydraulic leak on vehicle restraint,3,,yes
+2026-10-03,24257,Westside Lumber,Chris P,repair,dock seal stuck open,1.5,140.00,yes
+2026-10-03,24258,Commonwealth Hardware,Steve,pm,lubed and adjusted door opener,,65.00,yes
+2026-10-03,24259,Maple Leaf Packaging,Chris P,repair,hydraulic leak on dock leveler,4,85.00,N
+2026-10-06,24260,Kroft Steel Service,Ray K,install,installed new dock shelter,12,7900.00,
+2026-10-06,24261,Ohio Valley Grocers,Chris P,repair,door opener stuck open,2,375.00,
+2026-10-07,24262,Bob's Appliance Outlet,Darnell W.,callback,return visit dock leveler still noisy,1.5,,N
+2026-10-07,24263,Westside Lumber,Ray K,install,install high speed door dock 4,8,2400.00,
+2026-10-08,24264,Crossroads Cartage,Mike R.,pm,PM - replaced worn dock bumper parts,2.5,65.00,Y
+2026-10-09,,Granite Tire Distributors,J. Harris,repair,hydraulic leak on dock seal,3,220.00,Y
+2026-10-10,24266,Eastgate Medical Supply,J. Harris,pm,lubed and adjusted vehicle restraint,2,0.00,yes
+2026-10-10,24267,Liberty Office Products,Tony Delgado,callback,recheck dock shelter from last week,1,,yes
+2026-10-10,24268,Great Lakes Freight Terminal,Chris P,repair,dock seal stuck open,,85,?
+2026-10-10,24269,Central Ohio Beverage,Darnell W.,repair,replaced springs on vehicle restraint,5,375.00,Y
+2026-10-12,,Midwest Pet Supply,Ray K,repair,dock seal stuck open,1,,Y
+2026-10-12,24271,Great Lakes Freight Terminal,J. Harris,callback,return visit dock bumper still noisy,1.5,,yes
+2026-10-14,24272,Hoosier Logistics,J. Harris,repair,door opener won't close,3,,yes
+2026-10-14,24273,Granite Tire Distributors,J. Harris,warranty,warranty - vehicle restraint motor,2,180.00,
+2026-10-16,24274,Prairie State Logistics,Mike R.,pm,PM checklist done,2,65,
+2026-10-17,24275,Kroft Steel Service,Steve,pm,PM - replaced worn overhead door parts,2,25,N
+2026-10-17,24276,Summit Building Products,Ray K,repair,vehicle restraint stuck open,3,140.00,yes
+2026-10-19,24277,Bob's Appliance Outlet,Mike R.,install,new door opener x2,6,7900.00,
+2026-10-19,24278,Heartland Produce,Steve,repair,replaced cable on dock seal,4,220.00,
+2026-10-19,24279,Atlas Moving & Storage,Steve,pm,PM checklist done,2,,
+2026-10-20,24280,Oakridge Flooring Supply,J. Harris,pm,annual PM all doors,1.5,0.00,Y
+2026-10-20,24281,Summit Building Products,Tony Delgado,warranty,warranty replacement high speed door,1,180.00,yes
+2026-10-20,24282,Commonwealth Hardware,Luis M.,install,installed new dock bumper,6,7900.00,Y
+2026-10-21,,Trident Electrical Supply,Steve,warranty,warranty - dock leveler motor,1,180.00,?
+2026-10-21,24284,Bob's Appliance Outlet,Ray K,repair,high speed door won't close,1,375.00,
+2026-10-22,24285,Liberty Office Products,Darnell W.,pm,PM checklist done,3,40,
+2026-10-22,24286,Clearwater Bottling,Ray K,repair,dock shelter stuck open,2,375.00,N
+2026-10-23,24287,Bob's Appliance Outlet,Chris P,pm,PM - replaced worn vehicle restraint parts,1,65.00,N
+2026-10-23,24288,Northgate Industrial Park,Luis M.,warranty,warranty replacement door opener,3,180,Y
+2026-10-23,24289,Fairfield Fulfillment,Ray K,repair,overhead door won't close,3,140.00,
+2026-10-23,24290,Atlas Moving & Storage,Chris P,repair,overhead door stuck open,4,220.00,
+2026-10-23,24291,Central Ohio Beverage,Darnell W.,warranty,warranty - dock seal motor,1,,?
+2026-10-23,24292,Liberty Office Products,Ray K,repair,hydraulic leak on door opener,2,,?
+2026-10-23,24293,Oakridge Flooring Supply,Chris P,repair,dock shelter won't close,3,0,?
+2026-10-24,24294,Heartland Produce,Tony Delgado,warranty,warranty replacement dock leveler,3,450.00,N
+2026-10-24,24295,Riverside Foods Warehouse,Mike R.,repair,dock leveler won't close,2,610.00,N
+2026-10-24,24296,Northgate Industrial Park,Tony Delgado,repair,replaced springs on door opener,4,375.00,?
+2026-10-26,24297,Bluegrass Beverage Co,J. Harris,pm,lubed and adjusted dock bumper,3,,N
+2026-10-26,24298,Tri-County Distribution,Darnell W.,pm,lubed and adjusted vehicle restraint,2,65.00,yes
+2026-10-27,24299,Atlas Moving & Storage,J. Harris,repair,high speed door won't close,3,140.00,
+2026-10-28,24300,Tri-County Distribution,Chris P,pm,lubed and adjusted door opener,3,0.00,
+2026-10-28,24301,Crossroads Cartage,Luis M.,repair,replaced springs on door opener,1,140.00,?
+2026-10-28,24302,Liberty Office Products,Luis M.,callback,recheck high speed door from last week,1.5,0.00,
+2026-10-29,24303,Sunrise Bakery Distribution,Chris P,pm,PM - replaced worn vehicle restraint parts,2.5,65.00,?
+2026-10-29,24304,Kroft Steel Service,Tony Delgado,install,installed new door opener,12,3850.00,?
+2026-10-29,24305,Pioneer Feed & Grain,Chris P,pm,lubed and adjusted dock leveler,2,,
+2026-10-29,24306,Bob's Appliance Outlet,Mike R.,pm,PM checklist done,2,0.00,?
+2026-10-30,24307,Pioneer Feed & Grain,Steve,repair,replaced cable on dock leveler,1.5,220.00,?
+2026-10-30,24308,Allen Paper Supply,J. Harris,repair,door opener won't close,4,140.00,N
+2026-10-31,24309,Valley Pharma Distributors,Chris P,repair,replaced springs on door opener,4,85.00,
+2026-10-31,24310,Pioneer Feed & Grain,Chris P,repair,replaced springs on dock seal,4,0.00,yes
+2026-10-31,24311,Trident Electrical Supply,Luis M.,install,install high speed door dock 4,10,5200.00,?
+2026-10-31,24312,Great Lakes Freight Terminal,Luis M.,pm,lubed and adjusted dock seal,2.5,,?
