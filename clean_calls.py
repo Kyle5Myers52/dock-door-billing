@@ -11,6 +11,39 @@ type_map = {
     "callback/recheck":"callback",
     
     }
+customer_map = {
+    "Allen Paper":"Allen Paper Supply",
+    "Atlas Moving":"Atlas Moving & Storage",
+    "Atlas Moving And Storage":"Atlas Moving & Storage",
+    "Bluegrass Beverage":"Bluegrass Beverage Co",
+    "Bob'S Appliance":"Bob's Appliance Outlet",
+    "Bob'S Appliance Outlet":"Bob's Appliance Outlet",
+    "Buckeye Cold":"Buckeye Cold Storage",
+    "Buckeyeld Storage":"Buckeye Cold Storage",
+    "Central Ohio":"Central Ohio Beverage",
+    "Eastgate Medical":"Eastgate Medical Supply",
+    "Granite Tire":"Granite Tire Distributors",
+    "Great Lakes":"Great Lakes Freight Terminal",
+    "Gl Freight":"Great Lakes Freight Terminal",
+    "Great Lakes Frt Terminal":"Great Lakes Freight Terminal",
+    "Liberty Office":"Liberty Office Products",
+    "Lakeshore Auto Parts Dc":"Lakeshore Auto Parts DC",
+    "Midwest Pet":"Midwest Pet Supply",
+    "Northgate Industrial":"Northgate Industrial Park",
+    "Oakridge Flooring":"Oakridge Flooring Supply",
+    "Ohio Valley":"Ohio Valley Grocers",
+    "Pioneer Feed":"Pioneer Feed & Grain",
+    "Pioneer Feed And Grain":"Pioneer Feed & Grain",
+    "Prairie State":"Prairie State Logistics",
+    "Redline Express":"REDLINE EXPRESS LTL",
+    "Redline Express Ltl":"REDLINE EXPRESS LTL",
+    "Riverside Food Whse":"Riverside Foods Warehouse",    
+    "Riverside Foods":"Riverside Foods Warehouse",
+    "Trident Electrical":"Trident Electrical Supply",
+    "Union Cold":"Union Cold Chain",  
+    "Unionld Chain":"Union Cold Chain",  
+    } 
+
 shapes = ["%Y-%m-%d", "%m/%d/%Y", "%m/%d/%y", "%m/%d", "%b %d"] 
 seen = set()  # Initialize a set to track seen rows
 with open("data/raw/tech_call_log.csv") as f:
@@ -21,6 +54,7 @@ with open("data/raw/tech_call_log.csv") as f:
          continue  # Check if the row is not empty
         row[1] = row[1].strip().replace("#","").replace("WO","") 
         row[2] = row[2].strip().title() # Clean the third column (index 2)
+        row[2] = customer_map.get(row[2], row[2])  # Map the value using customer_map, default to original if not found
         row[6] = row[6].replace("hrs","").strip() # Clean the seventh column (index 6)
         row[7] = row[7].replace("$","").replace(",","").strip()
         row[4] = row[4].strip().lower()
