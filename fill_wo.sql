@@ -1,0 +1,14 @@
+UPDATE calls_clean SET WO='24007' WHERE Date='2026-06-06' AND Customer='Pioneer Feed & Grain' AND WO='';
+UPDATE calls_clean SET WO='24011' WHERE Date='2026-06-08' AND Customer='Clearwater Bottling' AND WO='';
+UPDATE calls_clean SET WO='24015' WHERE Date='2026-06-10' AND Customer='Commonwealth Hardware' AND WO='';
+UPDATE calls_clean SET WO='24033' WHERE Date='2026-06-19' AND Customer='Summit Building Products' AND WO='';
+UPDATE calls_clean SET WO='24042' WHERE Date='2026-06-20' AND Customer='Twin Rivers Seafood' AND WO='';
+UPDATE calls_clean SET WO='24080' WHERE Date='2026-07-14' AND Customer='Maple Leaf Packaging' AND WO='';
+UPDATE calls_clean SET WO='24103' WHERE Date='2026-07-25' AND Customer='Allen Paper Supply' AND WO='';
+UPDATE calls_clean SET WO='24139' WHERE Date='2026-08-10' AND Customer='Central Ohio Beverage' AND WO='';
+UPDATE calls_clean SET WO='24142' WHERE Date='2026-08-11' AND Customer='Oakridge Flooring Supply' AND WO='';
+UPDATE calls_clean SET WO='24152' WHERE Date='2026-08-15' AND Customer='Buckeye Cold Storage' AND WO='';
+UPDATE calls_clean SET WO='24158' WHERE Date='2026-08-17' AND Customer='Liberty Office Products' AND WO='';
+UPDATE calls_clean SET WO='24232' WHERE Date='2026-09-22' AND Customer='Pioneer Feed & Grain' AND WO='';
+UPDATE calls_clean SET WO='24265' WHERE Date='2026-10-09' AND Customer='Granite Tire Distributors' AND WO='';
+UPDATE calls_clean SET WO='24270' WHERE Date='2026-10-12' AND Customer='Midwest Pet Supply' AND WO='';
