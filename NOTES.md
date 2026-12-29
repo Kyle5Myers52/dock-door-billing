@@ -87,3 +87,27 @@
 ### Ask Dave
 - Service Call - 40
 - Emergency Repair - 27
+- Invoices 5212 and 5213 both bill WO 24153 ($4,600 each). Billed twice?
+- 8 billed calls had no hours in the call log
+- 21 calls had no WO number
+
+## Final Result
+
+- 254 billable calls (repair, pm, install), June to October 2026
+- 227 were invoiced, 27 were not
+- Unbilled total: $15,580 (hours x $125 + parts)
+  - Repairs: 17 calls, $9,250
+  - PMs: 9 calls, $3,180
+  - Installs: 1 call, $3,150 (Riverside, WO 24115)
+
+### How calls were matched
+- 157 by WO number
+- 14 had no WO on the call, matched by customer, amount and date (fill_wo.sql)
+- 55 had no WO on the invoice, matched by customer, amount and date
+- 1 matched by hand: WO 24206 to invoice 5247 (hours were blank)
+
+
+### Rebuild the tables
+1. Import both files from data/clean into dock.db
+2. Rename "WO #" to WO and "Parts $" to Parts
+3. Run fill_wo.sql, then unbilled.sql
