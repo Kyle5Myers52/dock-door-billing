@@ -19,6 +19,7 @@ with open("data/raw/quickbooks_invoices.csv") as f:
                 wo = ""  # Set wo to an empty string if no match is found
         row.append(wo)
         row[4] = row[4].replace("$","").replace(",","").strip()  # Clean the fifth column (index 4)
+        row[1] = datetime.strptime(row[1], "%m/%d/%Y").strftime("%Y-%m-%d")  # Convert the second column to YYYY-MM-DD format
         if tuple(row) in seen:
             continue  # Skip duplicate rows
         seen.add(tuple(row))  # Add the row to the set of seen rows
