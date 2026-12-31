@@ -1,0 +1,194 @@
+{
+  "name": "Unbilled Jobs Check",
+  "nodes": [
+    {
+      "parameters": {
+        "jsCode": "const calls = $('Calls').all();\nconst invoices = $('Invoices').all();\nconst billable = calls.filter(c => ['repair', 'pm', 'install'].includes(c.json.Type));\nconst invoiceWOs = invoices.map(i => i.json.WO).filter(wo => wo !== '');\nconst callsWOs = calls.map(c => c.json['WO #']).filter(wo => wo !== '');\nconst noInvoice = billable.filter(c => !invoiceWOs.includes(c.json['WO #']));\nconst looseInvoices = invoices.filter(i => i.json.WO === '' || !callsWOs.includes(i.json.WO));\nconst priced = noInvoice.map(c => ({ json: { ...c.json, Expected: Number(c.json.Hours) * 125 + Number(c.json['Parts $']) } }));\nconst daysAfter = (call, inv) => (new Date(inv.json.Date) - new Date(call.json.Date)) / 86400000;\nconst unbilled = priced.filter(c => !looseInvoices.some(i => i.json.Customer === c.json.Customer && Number(i.json.Amount) === c.json.Expected && daysAfter(c, i) >= 0 && daysAfter(c, i) <= 14));\nconst lines = unbilled.map(c => `${c.json.Date} | ${c.json.Customer} | WO ${c.json['WO #']} | $${c.json.Expected}`);\nreturn [{ json: { count: unbilled.length, body: lines.join('\\n') } }];"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        672,
+        0
+      ],
+      "id": "db390a68-5131-4f0b-946e-0716c82f43d7",
+      "name": "Code in JavaScript"
+    },
+    {
+      "parameters": {
+        "documentId": {
+          "__rl": true,
+          "value": "1XuTYJl9IRxdqVbbqWbM1J1a1xYx8bWEIpiV6-qM0Jy4",
+          "mode": "list",
+          "cachedResultName": "Dock Door Billing",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1XuTYJl9IRxdqVbbqWbM1J1a1xYx8bWEIpiV6-qM0Jy4/edit?usp=drivesdk"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": 1568444456,
+          "mode": "list",
+          "cachedResultName": "calls_clean",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1XuTYJl9IRxdqVbbqWbM1J1a1xYx8bWEIpiV6-qM0Jy4/edit#gid=1568444456"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        224,
+        0
+      ],
+      "id": "73082d61-50da-4b19-859b-4b20718c6dd6",
+      "name": "Calls",
+      "executeOnce": false,
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "SiRj1C2CNVP8uOyy",
+          "name": "Google Sheets account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "documentId": {
+          "__rl": true,
+          "value": "1XuTYJl9IRxdqVbbqWbM1J1a1xYx8bWEIpiV6-qM0Jy4",
+          "mode": "list",
+          "cachedResultName": "Dock Door Billing",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1XuTYJl9IRxdqVbbqWbM1J1a1xYx8bWEIpiV6-qM0Jy4/edit?usp=drivesdk"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": 996231312,
+          "mode": "list",
+          "cachedResultName": "invoices_clean",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1XuTYJl9IRxdqVbbqWbM1J1a1xYx8bWEIpiV6-qM0Jy4/edit#gid=996231312"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        448,
+        0
+      ],
+      "id": "31389d78-278b-43e5-bcd6-ab6e7e1c7e69",
+      "name": "Invoices",
+      "executeOnce": true,
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "SiRj1C2CNVP8uOyy",
+          "name": "Google Sheets account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "sendTo": "kylemyers330@gmail.com",
+        "subject": "Unbilled Jobs",
+        "emailType": "text",
+        "message": "={{ $json.count }}\n\n{{ $json.body }}",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2.2,
+      "position": [
+        896,
+        0
+      ],
+      "id": "0730fd41-f272-413a-aa52-1e116e56aa5a",
+      "name": "Send a message",
+      "webhookId": "7c2eab69-11fb-49a9-b556-120458fa1f77",
+      "credentials": {
+        "gmailOAuth2": {
+          "id": "tCJiz6nZga7j54np",
+          "name": "Gmail account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "weeks",
+              "triggerAtDay": [
+                1
+              ],
+              "triggerAtHour": 7
+            }
+          ]
+        }
+      },
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.4,
+      "position": [
+        0,
+        0
+      ],
+      "id": "f797a260-f708-4c27-9ca0-10efdd0c28d4",
+      "name": "Schedule Trigger"
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "Calls": {
+      "main": [
+        [
+          {
+            "node": "Invoices",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Invoices": {
+      "main": [
+        [
+          {
+            "node": "Code in JavaScript",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Code in JavaScript": {
+      "main": [
+        [
+          {
+            "node": "Send a message",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Schedule Trigger": {
+      "main": [
+        [
+          {
+            "node": "Calls",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": true,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate",
+    "availableInMCP": true
+  },
+  "versionId": "20c7fca0-d870-433e-98e2-f96c92eeb0c2",
+  "meta": {
+    "templateCredsSetupCompleted": true,
+    "instanceId": "7491b4f3292442fd3157a709fd345745d1891d6aeea669d6447b1c1b0a8b8b49"
+  },
+  "nodeGroups": [],
+  "id": "EvKBu9UFHX2FyRH0",
+  "tags": []
+}
