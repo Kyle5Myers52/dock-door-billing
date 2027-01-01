@@ -84,7 +84,7 @@
     },
     {
       "parameters": {
-        "sendTo": "kylemyers330@gmail.com",
+        "sendTo": "your@example.com",
         "subject": "Unbilled Jobs",
         "emailType": "text",
         "message": "={{ $json.count }}\n\n{{ $json.body }}",
