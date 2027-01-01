@@ -36,6 +36,14 @@ The two files didn't line up, so they had to be cleaned before they could be com
 
 The raw files are never changed. Cleaned copies go in `data/clean/`.
 
+## The weekly check
+
+![n8n workflow](workflow.png)
+
+`unbilled_jobs_workflow.json` is an n8n workflow that runs every Monday at 7am. It reads the cleaned calls and invoices from a Google Sheet, finds billable calls with no invoice, and emails the list.
+
+It lists 28 jobs instead of 27. The extra one (WO 24206, $220) was billed, but its invoice has no work order number and the call log has no hours, so the simpler check can't match it. Someone should look at it before billing.
+
 ## Run it yourself
 
 You need Python 3 and SQLite. There is nothing else to install.
