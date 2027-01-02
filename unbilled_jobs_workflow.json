@@ -20,15 +20,13 @@
           "__rl": true,
           "value": "1XuTYJl9IRxdqVbbqWbM1J1a1xYx8bWEIpiV6-qM0Jy4",
           "mode": "list",
-          "cachedResultName": "Dock Door Billing",
-          "value": "YOUR_SHEET_ID",
+          "cachedResultName": "Dock Door Billing"
         },
         "sheetName": {
           "__rl": true,
           "value": 1568444456,
           "mode": "list",
-          "cachedResultName": "calls_clean",
-          "cachedResultUrl":"value": "YOUR_SHEET_ID",
+          "cachedResultName": "calls_clean"
         },
         "options": {}
       },
@@ -55,14 +53,13 @@
           "value": "1XuTYJl9IRxdqVbbqWbM1J1a1xYx8bWEIpiV6-qM0Jy4",
           "mode": "list",
           "cachedResultName": "Dock Door Billing",
-          "cachedResultUrl": "value": "YOUR_SHEET_ID",
+          "Value": "YOUR_SHEET_ID"
         },
         "sheetName": {
           "__rl": true,
           "value": 996231312,
           "mode": "list",
-          "cachedResultName": "invoices_clean",
-          "cachedResultUrl": "value": "YOUR_SHEET_ID",
+          "cachedResultName": "invoices_clean"
         },
         "options": {}
       },
